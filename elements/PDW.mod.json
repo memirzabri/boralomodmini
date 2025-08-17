@@ -1,0 +1,33 @@
+{
+  "_fv": 18,
+  "_type": "tool",
+  "definition": {
+    "renderType": 1,
+    "texture": "void_multi",
+    "customModelName": "pdw_memirzabri:default",
+    "name": "PDW",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "toolType": "Special",
+    "harvestLevel": 1,
+    "efficiency": 1.0,
+    "attackSpeed": 5.0,
+    "enchantability": 1,
+    "damageVsEntity": 1.0,
+    "usageCount": 42,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "PDWRightClickedInAir"
+    },
+    "onItemInInventoryTick": {
+      "name": "PDWToolInInventoryTick"
+    }
+  }
+}

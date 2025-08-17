@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "hyperoxinpower",
+        "1": "hypertoxin",
+        "missing": "hypertoxin"
+      },
+      "name": "default"
+    }
+  }
+}

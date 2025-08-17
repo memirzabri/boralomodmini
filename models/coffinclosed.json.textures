@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "coffin1",
+        "1": "coffin2",
+        "missing": "coffin4"
+      },
+      "name": "default"
+    }
+  }
+}

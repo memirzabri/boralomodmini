@@ -1,0 +1,28 @@
+{
+  "_fv": 18,
+  "_type": "potion",
+  "definition": {
+    "name": "Stoned Potion",
+    "effectName": "Stoned Potion",
+    "icon": "stoneentity.png",
+    "color": {
+      "value": -6710887,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "isBad": false,
+    "isBenefitical": false,
+    "registerPotionType": false,
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "onStarted": {
+      "name": "StonedPotionPotionStartedapplied"
+    },
+    "onActiveTick": {
+      "name": "StonedPotionOnPotionActiveTick"
+    },
+    "onExpired": {
+      "name": "StonedPotionPotionExpires"
+    }
+  }
+}

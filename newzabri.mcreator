@@ -1,0 +1,1693 @@
+{
+  "id_map": {
+    "ENTITY": 10,
+    "GUI": 1,
+    "DIMENSION": 1
+  },
+  "mod_elements": [
+    {
+      "name": "ReinforcedArm",
+      "type": "item",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "reinforced_arm"
+    },
+    {
+      "name": "ReinforcedDirtArmGUI",
+      "type": "gui",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {
+        "0": 1
+      },
+      "registry_name": "reinforced_dirt_arm_gui"
+    },
+    {
+      "name": "ReinforcedDirtArmCallBotProcedure",
+      "type": "procedure",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "reinforced_dirt_arm_call_bot_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "guistate",
+            "type": "map"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BobbyBotSteve",
+      "type": "mob",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {
+        "0": 1,
+        "1": 2
+      },
+      "registry_name": "bobby_bot_steve"
+    },
+    {
+      "name": "BobbyBotAlex",
+      "type": "mob",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {
+        "0": 3,
+        "1": 4
+      },
+      "registry_name": "bobby_bot_alex"
+    },
+    {
+      "name": "ReinforcedArmRightClickedInAir",
+      "type": "procedure",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "reinforced_arm_right_clicked_in_air",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Hyperoxin",
+      "type": "food",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": true,
+      "ids": {},
+      "registry_name": "hyperoxin"
+    },
+    {
+      "name": "HyperoxinPower",
+      "type": "potion",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "hyperoxin_power"
+    },
+    {
+      "name": "HyperoxinPower2",
+      "type": "potion",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "hyperoxin_power_2"
+    },
+    {
+      "name": "HyperoxinPower3",
+      "type": "potion",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "hyperoxin_power_3"
+    },
+    {
+      "name": "HyperoxinFoodEaten",
+      "type": "procedure",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "hyperoxin_food_eaten",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ResettingSword",
+      "type": "gun",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {
+        "0": 6
+      },
+      "registry_name": "resetting_sword"
+    },
+    {
+      "name": "ResettingSwordYerde",
+      "type": "block",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "resetting_sword_yerde"
+    },
+    {
+      "name": "ResettingSwordBulletHitsBlock",
+      "type": "procedure",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "resetting_sword_bullet_hits_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ResettingSwordResets",
+      "type": "procedure",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "resetting_sword_resets",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HarkosStaff",
+      "type": "item",
+      "sortid": 16,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "harkos_staff"
+    },
+    {
+      "name": "CoffinPlayerOpen",
+      "type": "block",
+      "sortid": 17,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "coffin_player_open"
+    },
+    {
+      "name": "CoffinPlayerClosed",
+      "type": "block",
+      "sortid": 18,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "coffin_player_closed"
+    },
+    {
+      "name": "HarkosStaffLivingEntityIsHitWithItem",
+      "type": "procedure",
+      "sortid": 19,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "harkos_staff_living_entity_is_hit_with_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PlayerCoffinAnimation",
+      "type": "mob",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {
+        "0": 7,
+        "1": 8
+      },
+      "registry_name": "player_coffin_animation"
+    },
+    {
+      "name": "CoffinPlayerClosedOnBlockRightClicked",
+      "type": "procedure",
+      "sortid": 21,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "coffin_player_closed_on_block_right_clicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CoffinPlayerOpenUpdateTick",
+      "type": "procedure",
+      "sortid": 22,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "coffin_player_open_update_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FreedomStone",
+      "type": "item",
+      "sortid": 23,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "freedom_stone"
+    },
+    {
+      "name": "CoffinPlayerOpenOnBlockRightClicked",
+      "type": "procedure",
+      "sortid": 23,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "coffin_player_open_on_block_right_clicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VoidMultiTool",
+      "type": "tool",
+      "sortid": 24,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "void_multi_tool"
+    },
+    {
+      "name": "Fallen",
+      "type": "potion",
+      "sortid": 25,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen"
+    },
+    {
+      "name": "FallenPotionStartedapplied",
+      "type": "procedure",
+      "sortid": 26,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_potion_startedapplied",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenSkin",
+      "type": "armor",
+      "sortid": 27,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_skin",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": false,
+        "ec": true
+      }
+    },
+    {
+      "name": "FallenOnPotionActiveTick",
+      "type": "procedure",
+      "sortid": 27,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_on_potion_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenPotionExpires",
+      "type": "procedure",
+      "sortid": 28,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_potion_expires",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VoidMultiToolLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 29,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "void_multi_tool_living_entity_is_hit_with_tool",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenBlockEntityWalksOnTheBlock",
+      "type": "procedure",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_block_entity_walks_on_the_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenBasla",
+      "type": "potion",
+      "sortid": 31,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_basla"
+    },
+    {
+      "name": "FallenBlock",
+      "type": "block",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_block"
+    },
+    {
+      "name": "Fallen5",
+      "type": "armor",
+      "sortid": 32,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_5",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": false,
+        "ec": true
+      }
+    },
+    {
+      "name": "Fallen4",
+      "type": "armor",
+      "sortid": 33,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_4",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": false,
+        "ec": true
+      }
+    },
+    {
+      "name": "Fallen3",
+      "type": "armor",
+      "sortid": 34,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_3",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": false,
+        "ec": true
+      }
+    },
+    {
+      "name": "Fallen2",
+      "type": "armor",
+      "sortid": 35,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_2",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": false,
+        "ec": true
+      }
+    },
+    {
+      "name": "Fallen1",
+      "type": "armor",
+      "sortid": 36,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_1",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": false,
+        "ec": true
+      }
+    },
+    {
+      "name": "FallenBaslaPotionExpires",
+      "type": "procedure",
+      "sortid": 37,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_basla_potion_expires",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenPlayerBlock",
+      "type": "block",
+      "sortid": 38,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_player_block"
+    },
+    {
+      "name": "FallenPlayerItem",
+      "type": "item",
+      "sortid": 39,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_player_item"
+    },
+    {
+      "name": "FallenPlayerItemItemInInventoryTick",
+      "type": "procedure",
+      "sortid": 40,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_player_item_item_in_inventory_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenPlayerItemRightClickedOnBlock",
+      "type": "procedure",
+      "sortid": 41,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_player_item_right_clicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenPlayerBlockBlockDestroyedByPlayer",
+      "type": "procedure",
+      "sortid": 42,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_player_block_block_destroyed_by_player",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenPlayerBlockBlockAdded",
+      "type": "procedure",
+      "sortid": 43,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_player_block_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FallenPlayerBlockOnBlockRightClicked",
+      "type": "procedure",
+      "sortid": 44,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "fallen_player_block_on_block_right_clicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ParadoxOakPlanks",
+      "type": "block",
+      "sortid": 45,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "paradox_oak_planks"
+    },
+    {
+      "name": "ParadoxBiome",
+      "type": "biome",
+      "sortid": 46,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "paradox_biome"
+    },
+    {
+      "name": "ParadoxDimension",
+      "type": "dimension",
+      "sortid": 47,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {
+        "1": 1
+      },
+      "registry_name": "paradox_dimension",
+      "metadata": {
+        "ep": false
+      }
+    },
+    {
+      "name": "ParadoxSpruceDoor",
+      "type": "block",
+      "sortid": 48,
+      "compiles": true,
+      "locked_code": true,
+      "ids": {},
+      "registry_name": "paradox_spruce_door"
+    },
+    {
+      "name": "ParadoxDimensionPlayerEntersDimension",
+      "type": "procedure",
+      "sortid": 49,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "paradox_dimension_player_enters_dimension",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ParadoxOak2Planks",
+      "type": "block",
+      "sortid": 50,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "paradox_oak_2_planks"
+    },
+    {
+      "name": "ParadoxOakPlanksEntityWalksOnTheBlock",
+      "type": "procedure",
+      "sortid": 51,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "paradox_oak_planks_entity_walks_on_the_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ParadoxOak2PlanksEntityWalksOnTheBlock",
+      "type": "procedure",
+      "sortid": 52,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "paradox_oak_2_planks_entity_walks_on_the_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ParadoxSpruceDoorBlockAdded",
+      "type": "procedure",
+      "sortid": 53,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "paradox_spruce_door_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ParadoxFinish",
+      "type": "block",
+      "sortid": 54,
+      "compiles": true,
+      "locked_code": true,
+      "ids": {},
+      "registry_name": "paradox_finish"
+    },
+    {
+      "name": "StoneConverterer",
+      "type": "item",
+      "sortid": 55,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stone_converterer"
+    },
+    {
+      "name": "StonedPlayerLayer",
+      "type": "armor",
+      "sortid": 56,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_player_layer",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": false,
+        "ec": true
+      }
+    },
+    {
+      "name": "StonedPotionPotionStartedapplied",
+      "type": "procedure",
+      "sortid": 57,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_potion_potion_startedapplied",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedPotion",
+      "type": "potion",
+      "sortid": 57,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_potion"
+    },
+    {
+      "name": "StonePlayerBlock",
+      "type": "block",
+      "sortid": 58,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stone_player_block"
+    },
+    {
+      "name": "StonedEntityItem",
+      "type": "item",
+      "sortid": 59,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_entity_item"
+    },
+    {
+      "name": "StoneConvertererLivingEntityIsHitWithItem",
+      "type": "procedure",
+      "sortid": 60,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stone_converterer_living_entity_is_hit_with_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedEntityItemRightClickedOnBlock",
+      "type": "procedure",
+      "sortid": 61,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_entity_item_right_clicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedEntityItemLivingEntityIsHitWithItem",
+      "type": "procedure",
+      "sortid": 62,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_entity_item_living_entity_is_hit_with_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedPotionOnPotionActiveTick",
+      "type": "procedure",
+      "sortid": 63,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_potion_on_potion_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedPotionPotionExpires",
+      "type": "procedure",
+      "sortid": 64,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_potion_potion_expires",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonePlayerBlockBlockAdded",
+      "type": "procedure",
+      "sortid": 65,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stone_player_block_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedPlayerItem",
+      "type": "item",
+      "sortid": 66,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_player_item"
+    },
+    {
+      "name": "StonePlayerBlockBlockDestroyedByPlayer",
+      "type": "procedure",
+      "sortid": 66,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stone_player_block_block_destroyed_by_player",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedPlayerItemRightClickedOnBlock",
+      "type": "procedure",
+      "sortid": 67,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_player_item_right_clicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StonedPlayerItemItemInInventoryTick",
+      "type": "procedure",
+      "sortid": 68,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "stoned_player_item_item_in_inventory_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PDW",
+      "type": "tool",
+      "sortid": 69,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "pdw"
+    },
+    {
+      "name": "PDWBullets",
+      "type": "gun",
+      "sortid": 70,
+      "compiles": true,
+      "locked_code": true,
+      "ids": {
+        "0": 10
+      },
+      "registry_name": "pdw_bullets"
+    },
+    {
+      "name": "PDWRightClickedInAir",
+      "type": "procedure",
+      "sortid": 71,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "pdw_right_clicked_in_air",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PDWToolInInventoryTick",
+      "type": "procedure",
+      "sortid": 72,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "pdw_tool_in_inventory_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "bobbybotname",
+      "type": "string",
+      "scope": "global",
+      "value": ""
+    },
+    {
+      "name": "harkosplayername",
+      "type": "string",
+      "scope": "world",
+      "value": ""
+    },
+    {
+      "name": "gecicifallen",
+      "type": "string",
+      "scope": "map",
+      "value": ""
+    },
+    {
+      "name": "fallenyaw",
+      "type": "number",
+      "scope": "global",
+      "value": "0"
+    },
+    {
+      "name": "fallenpitch",
+      "type": "number",
+      "scope": "global",
+      "value": "0"
+    },
+    {
+      "name": "fallenname",
+      "type": "string",
+      "scope": "map",
+      "value": ""
+    },
+    {
+      "name": "intheparadox",
+      "type": "logic",
+      "scope": "global",
+      "value": "false"
+    },
+    {
+      "name": "paradoxplayerx",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "paradoxplayery",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "paradoxplayerz",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "gecicistone",
+      "type": "string",
+      "scope": "map",
+      "value": ""
+    },
+    {
+      "name": "stonedname",
+      "type": "string",
+      "scope": "map",
+      "value": ""
+    },
+    {
+      "name": "stoneuuid",
+      "type": "string",
+      "scope": "world",
+      "value": ""
+    },
+    {
+      "name": "stonepitch",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "stoneyaw",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "stonex",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "stoney",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "stonez",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "language_map": {
+    "en_us": {
+      "item.harkos_staff.name": "Harkos Staff",
+      "item.void_multi_tool.name": "Void Multi Tool",
+      "tile.paradox_oak_2_planks.name": "Paradox Oak Planks",
+      "item.fallen_2legs.name": "Fallend",
+      "lingering_potion.effect.fallen": "Lingering Fallen",
+      "potion.effect.hyperoxin_power_3": "Hyperoxin Power (Lvl 3)",
+      "lingering_potion.effect.hyperoxin_power_3": "Lingering Hyperoxin Power (Lvl 3)",
+      "effect.hyperoxin_power": "Hyperoxin Power",
+      "potion.effect.hyperoxin_power_2": "Hyperoxin Power (Lvl 2)",
+      "lingering_potion.effect.hyperoxin_power_2": "Lingering Hyperoxin Power (Lvl 2)",
+      "item.fallen_skinbody.name": "Fallend",
+      "item.fallen_3boots.name": "Fallen Skin Boots",
+      "tipped_arrow.effect.hyperoxin_power": "Arrow of Hyperoxin Power",
+      "tile.paradox_finish.name": "Paradox Finish",
+      "tile.coffin_player_closed.name": "Coffin Player Open",
+      "item.fallen_5body.name": "Fallend",
+      "item.fallen_3helmet.name": "Fallend",
+      "entity.bobby_bot_alex.name": "Bobby Bot Alex",
+      "tile.coffin_player_open.name": "Coffin Player Open",
+      "item.fallen_2body.name": "Fallend",
+      "tipped_arrow.effect.fallen": "Arrow of Fallen",
+      "potion.effect.fallen": "Fallen",
+      "item.fallen_skinlegs.name": "Fallend",
+      "tile.fallen_player_block.name": "Fallen Player Block",
+      "tile.resetting_sword_yerde.name": "Resetting Sword Yerde",
+      "effect.fallen_basla": "Fallen Basla",
+      "item.fallen_1body.name": "Fallend",
+      "item.fallen_skinboots.name": "Fallen Skin Boots",
+      "item.fallen_player_item.name": "net.mcreator.newzabri.block.fallenplayeritem",
+      "item.fallen_1helmet.name": "Fallend",
+      "item.fallen_2boots.name": "Fallen Skin Boots",
+      "item.hyperoxin.name": "Hyperoxin",
+      "splash_potion.effect.fallen": "Splash Fallen",
+      "lingering_potion.effect.fallen_basla": "Lingering Fallen Basla",
+      "item.stoned_player_layerlegs.name": "Stoned",
+      "item.fallen_3legs.name": "Fallend",
+      "splash_potion.effect.fallen_basla": "Splash Fallen Basla",
+      "tile.paradox_oak_planks.name": "Paradox Oak Planks",
+      "potion.effect.stoned_potion": "Stoned Potion",
+      "tile.fallen_block.name": "Fallen Block",
+      "tipped_arrow.effect.stoned_potion": "Arrow of Stoned Potion",
+      "tile.paradox_spruce_door.name": "Paradox Spruce Door",
+      "item.stoned_player_layerboots.name": "Stoned Player Layer Boots",
+      "potion.effect.fallen_basla": "Fallen Basla",
+      "entity.player_coffin_animation.name": "Player Coffin Animation",
+      "item.stoned_player_layerhelmet.name": "Stoned",
+      "item.fallen_skinhelmet.name": "Fallend",
+      "item.resetting_sword.name": "Resetting Sword",
+      "tipped_arrow.effect.fallen_basla": "Arrow of Fallen Basla",
+      "splash_potion.effect.stoned_potion": "Splash Stoned Potion",
+      "item.stoned_player_item.name": "Stoned Player Item",
+      "splash_potion.effect.hyperoxin_power": "Splash Hyperoxin Power",
+      "effect.hyperoxin_power_2": "Hyperoxin Power (Lvl 2)",
+      "item.pdw.name": "PDW",
+      "effect.hyperoxin_power_3": "Hyperoxin Power (Lvl 3)",
+      "item.fallen_4legs.name": "Fallend",
+      "tipped_arrow.effect.hyperoxin_power_3": "Arrow of Hyperoxin Power (Lvl 3)",
+      "item.fallen_5boots.name": "Fallen Skin Boots",
+      "tile.stone_player_block.name": "Stone Player Block",
+      "tipped_arrow.effect.hyperoxin_power_2": "Arrow of Hyperoxin Power (Lvl 2)",
+      "item.fallen_1legs.name": "Fallend",
+      "item.fallen_2helmet.name": "Fallend",
+      "item.fallen_4boots.name": "Fallen Skin Boots",
+      "item.stoned_player_layerbody.name": "Stoned",
+      "lingering_potion.effect.hyperoxin_power": "Lingering Hyperoxin Power",
+      "item.fallen_4body.name": "Fallend",
+      "effect.fallen": "Fallen",
+      "item.stone_converterer.name": "Stone Converterer",
+      "item.fallen_5helmet.name": "Fallend",
+      "item.paradox_dimension.name": "Paradox Dimension Portal Igniter",
+      "effect.stoned_potion": "Stoned Potion",
+      "item.pdw_bullets.name": "PDW Bullets",
+      "item.fallen_4helmet.name": "Fallend",
+      "item.reinforced_arm.name": "Reinforced Dirt Arm",
+      "item.stoned_entity_item.name": "Stoned Entity Item",
+      "item.freedom_stone.name": "Freedom Stone",
+      "item.fallen_1boots.name": "Fallen Skin Boots",
+      "splash_potion.effect.hyperoxin_power_3": "Splash Hyperoxin Power (Lvl 3)",
+      "lingering_potion.effect.stoned_potion": "Lingering Stoned Potion",
+      "potion.effect.hyperoxin_power": "Hyperoxin Power",
+      "splash_potion.effect.hyperoxin_power_2": "Splash Hyperoxin Power (Lvl 2)",
+      "entity.bobby_bot_steve.name": "Bobby Bot Steve",
+      "item.fallen_5legs.name": "Fallend",
+      "item.fallen_3body.name": "Fallend"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "newzabri",
+    "modName": "BoraLo Mod [Mini]",
+    "version": "1.0.0",
+    "description": "Bu Mod, BoraLo\u0027nun videolarýnda yaptýðý hareketleri ekleyebilir. (!)",
+    "author": "MemirZabri",
+    "websiteURL": "https://www.youtube.com/@MemirZabri",
+    "license": "Academic Free License v3.0",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": true,
+    "modPicture": "memirzabriabim",
+    "requiredMods": [
+      " moreplayermodels",
+      "ebwizardry"
+    ],
+    "dependencies": [
+      "ebwizardry"
+    ],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.12.2",
+    "credits": "Memir Zabri",
+    "modElementsPackage": "net.mcreator.newzabri",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202100118117
+}

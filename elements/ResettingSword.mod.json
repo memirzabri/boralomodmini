@@ -1,0 +1,40 @@
+{
+  "_fv": 18,
+  "_type": "gun",
+  "definition": {
+    "renderType": 1,
+    "texture": "betterdirt",
+    "customModelName": "proximity_projection_keys:default",
+    "name": "Resetting Sword",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "stackSize": 1,
+    "ammoItem": {
+      "value": "CUSTOM:ResettingSword"
+    },
+    "shootConstantly": false,
+    "usageCount": 100,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "hasGlow": false,
+    "animation": "none",
+    "enableMeleeDamage": true,
+    "damageVsEntity": 7.0,
+    "bulletPower": 1.5,
+    "bulletDamage": 1.0,
+    "bulletKnockback": 1,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": "Blocks.ACACIA_DOOR"
+    },
+    "bulletModel": "Modelproximity_projection_keys_projectile",
+    "customBulletModelTexture": "redkey_entity.png",
+    "onBulletHitsBlock": {
+      "name": "ResettingSwordBulletHitsBlock"
+    }
+  }
+}

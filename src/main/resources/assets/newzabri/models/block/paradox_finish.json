@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "newzabri:blocks/coffin3",
+    "up": "newzabri:blocks/coffin3",
+    "north": "newzabri:blocks/coffin3",
+    "east": "newzabri:blocks/coffin3",
+    "south": "newzabri:blocks/coffin3",
+    "west": "newzabri:blocks/coffin3",
+    "particle": "newzabri:blocks/coffin3"
+  }
+}

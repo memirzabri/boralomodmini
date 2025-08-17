@@ -1,0 +1,25 @@
+[
+  {
+    "modid": "newzabri",
+    "name": "BoraLo Mod [Mini]",
+    "description": "Bu Mod, BoraLo'nun videolarýnda yaptýðý hareketleri ekleyebilir. (!)",
+    "version": "1.0.0",
+    "credits": "Memir Zabri",
+    "logoFile": "assets/newzabri/textures/memirzabriabim.png",
+    "mcversion": "1.12.2",
+    "url": "https://www.youtube.com/@MemirZabri",
+    "updateUrl": "",
+    "authorList": [
+      "MemirZabri"
+    ],
+    "dependencies": [
+      "ebwizardry"
+    ],
+    "dependants": [],
+    "requiredMods": [
+      " moreplayermodels",
+      "ebwizardry"
+    ],
+    "useDependencyInformation": "true"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "parent": "newzabri:custom/proximity_projection_keys_yerde",
+  "textures": {
+    "all": "newzabri:blocks/red_key",
+    "particle": "newzabri:blocks/red_key",
+    "0": "newzabri:blocks/red_key"
+  }
+}

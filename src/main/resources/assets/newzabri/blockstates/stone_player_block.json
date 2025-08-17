@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "newzabri:stone_player_block"
+    }
+  }
+}

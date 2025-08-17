@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "newzabri:blocks/coffin3",
+    "particle": "newzabri:blocks/coffin3"
+  }
+}

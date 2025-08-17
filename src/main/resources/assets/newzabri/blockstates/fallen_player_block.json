@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "normal": {
+      "model": "newzabri:fallen_player_block"
+    },
+    "facing=north": {
+      "model": "newzabri:fallen_player_block"
+    },
+    "facing=east": {
+      "model": "newzabri:fallen_player_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "newzabri:fallen_player_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "newzabri:fallen_player_block",
+      "y": 270
+    }
+  }
+}

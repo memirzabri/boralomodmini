@@ -1,0 +1,53 @@
+{
+  "_fv": 18,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "text": "Çaðýr",
+          "onClick": {
+            "name": "ReinforcedDirtArmCallBotProcedure"
+          },
+          "width": 50,
+          "height": 20,
+          "name": "Çaðýr",
+          "x": 254,
+          "y": 110
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "bobby15",
+          "width": 120,
+          "height": 20,
+          "name": "bobbybot",
+          "x": 123,
+          "y": 110
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "Bot Çaðýr:",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "Bot Çaðýr:",
+          "x": 123,
+          "y": 99
+        }
+      }
+    ]
+  }
+}

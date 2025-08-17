@@ -1,0 +1,81 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "Downloads/dirtkol",
+		"2": "OneDrive/Masaüstü/betterdirt",
+		"particle": "OneDrive/Masaüstü/betterdirt"
+	},
+	"elements": [
+		{
+			"name": "Right Arm",
+			"from": [7, 0, 6],
+			"to": [10, 12, 10],
+			"faces": {
+				"north": {"uv": [5, 4, 8, 16], "texture": "#1"},
+				"east": {"uv": [1, 4, 5, 16], "texture": "#1"},
+				"south": {"uv": [12, 4, 15, 16], "texture": "#1"},
+				"west": {"uv": [8, 4, 12, 16], "texture": "#1"},
+				"up": {"uv": [8, 4, 5, 0], "texture": "#1"},
+				"down": {"uv": [11, 0, 8, 4], "texture": "#1"}
+			}
+		},
+		{
+			"name": "Right Arm Layer",
+			"from": [6.75, -0.25, 5.75],
+			"to": [10.25, 12.25, 10.25],
+			"faces": {
+				"north": {"uv": [5, 4, 8, 16], "texture": "#2"},
+				"east": {"uv": [1, 4, 5, 16], "texture": "#2"},
+				"south": {"uv": [12, 4, 15, 16], "texture": "#2"},
+				"west": {"uv": [8, 4, 12, 16], "texture": "#2"},
+				"up": {"uv": [8, 4, 5, 0], "texture": "#2"},
+				"down": {"uv": [11, 0, 8, 4], "texture": "#2"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, 0, 0],
+			"translation": [-0.67, -2, 8.07],
+			"scale": [1.34, 1.01, 1.01]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, 0, 0],
+			"translation": [0.67, -2, 8.07],
+			"scale": [1.34, 1.01, 1.01]
+		},
+		"firstperson_righthand": {
+			"rotation": [75, 70, 65],
+			"translation": [-0.5, -3.5, 0]
+		},
+		"firstperson_lefthand": {
+			"rotation": [75, 70, 65],
+			"translation": [0.5, -3.5, 0]
+		},
+		"ground": {
+			"translation": [0, 4.25, 0]
+		},
+		"gui": {
+			"rotation": [15, 15, 0],
+			"translation": [0, 1.75, 0]
+		},
+		"head": {
+			"translation": [-0.5, 2.25, -4.75]
+		}
+	},
+	"groups": [
+		{
+			"name": "gelismistorpakkolgercek",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [
+				{
+					"name": "RightArm",
+					"origin": [5, 22, 0],
+					"color": 0,
+					"children": [0, 1]
+				}
+			]
+		}
+	]
+}

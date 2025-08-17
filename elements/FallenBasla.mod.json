@@ -1,0 +1,22 @@
+{
+  "_fv": 18,
+  "_type": "potion",
+  "definition": {
+    "name": "Fallen Basla",
+    "effectName": "Fallen Basla",
+    "icon": "fallen5.png",
+    "color": {
+      "value": -10092442,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "isBad": false,
+    "isBenefitical": false,
+    "registerPotionType": false,
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "onExpired": {
+      "name": "FallenBaslaPotionExpires"
+    }
+  }
+}

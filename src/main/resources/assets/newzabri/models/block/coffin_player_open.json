@@ -1,0 +1,11 @@
+{
+  "parent": "newzabri:custom/coffinopen",
+  "textures": {
+    "all": "newzabri:blocks/coffin1",
+    "particle": "newzabri:blocks/coffin1",
+    "0": "newzabri:blocks/coffin1",
+    "1": "newzabri:blocks/coffin2",
+    "2": "newzabri:blocks/coffin3",
+    "missing": "newzabri:blocks/coffin4"
+  }
+}

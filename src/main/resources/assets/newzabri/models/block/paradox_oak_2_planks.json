@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "newzabri:blocks/old_planks",
+    "up": "newzabri:blocks/old_planks",
+    "north": "newzabri:blocks/old_planks",
+    "east": "newzabri:blocks/old_planks",
+    "south": "newzabri:blocks/old_planks",
+    "west": "newzabri:blocks/old_planks",
+    "particle": "newzabri:blocks/old_planks"
+  }
+}
